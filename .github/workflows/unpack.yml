@@ -1,9 +1,0 @@
-name: Unpack
-on: [push]
-permissions: {contents: write}
-jobs:
-  unpack:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - run: "if [ -d skill-pack-2026-12-28 ]; then cp -a skill-pack-2026-12-28/. .; rm -rf skill-pack-2026-12-28; git config user.name 'Aryanmouli Cherupalli'; git config user.email 'Aryanch1@users.noreply.github.com'; git add -A; git commit -m 'Add Skills Pack 19 skills'; git push; fi"
